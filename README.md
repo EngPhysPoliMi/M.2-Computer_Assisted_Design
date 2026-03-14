@@ -1,6 +1,6 @@
-# M.2 - Computer Assisted Design
+# M.2 - Computer Assisted Optical System Design
 
-Repository for "Computer Assisted Design".
+Repository for "Computer Assisted Optical System Design".
 
 
 ## Use instructions
