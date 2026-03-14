@@ -1,6 +1,6 @@
-# x.y - Template
+# M.2 - Computer Assisted Design
 
-Repository for "Template".
+Repository for "Computer Assisted Design".
 
 
 ## Use instructions
